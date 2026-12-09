@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Konsumentkollen – vilket paket är billigast?</title>
+<meta name="description" content="Räkna ut pris per liter och kilo, genomskåda erbjudanden och skilj fakta från reklam. Hem- och konsumentkunskap åk 4–6, femton uppgifter i tre nivåer.">
+<meta property="og:title" content="Konsumentkollen – vilket paket är billigast?">
+<meta property="og:description" content="Femton uppgifter om jämförpris, erbjudanden och konsumentinformation. Hem- och konsumentkunskap åk 4–6.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://konsumentkollen.shipholm.dev/kort.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://konsumentkollen.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-09">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+
+<header class="hud" id="hud" hidden>
+  <div class="hud-rad">
+    <span class="hud-prickar" id="hudprickar" role="status" aria-label="Uppgifter i nivån"></span>
+    <span class="hud-stjarnor" id="stjarnrad" role="status">★ 0</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <div class="topp">
+    <h1 class="fraga" id="fraga"></h1>
+    <p class="system" id="system"></p>
+  </div>
+
+  <div class="karta" id="karta" role="group" aria-label="Förpackningarna"></div>
+
+  <div class="forklaringsrad">
+    <p class="forklaring" id="forklaring" hidden></p>
+    <button class="nasta" id="nasta" hidden>Nästa</button>
+  </div>
+</main>
+
+<section class="start" id="start">
+  <div class="start-inner">
+    <div class="kotten-ram" id="kottenstart" aria-hidden="true"></div>
+    <h1>Konsumentkollen</h1>
+    <p class="ingress">Samma vara finns i många storlekar och priser. Räkna om till pris per liter eller kilo, tryck på paketet som är billigast – och lär dig vilken text på förpackningen som är fakta.</p>
+    <button class="spela-knapp" id="spelaknapp">Spela</button>
+    <p class="start-niva">Tre nivåer · femton uppgifter · stjärnor för den som svarar rätt direkt</p>
+
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p><strong>Vad appen tränar:</strong> att räkna om pris till samma enhet – kr per liter, kr per kilo, kr per rulle – så att två förpackningar går att jämföra. Nivå två lägger till erbjudanden som ”2 för 30 kr”, där man måste räkna per styck innan man kan avgöra vad som är billigast. Nivå tre tränar att skilja saklig konsumentinformation (innehållsförteckning, jämförpris, bäst före-datum, en siffra som går att kontrollera) från reklam och säljande omdömen.</p>
+      <p><strong>Lgr22, hem- och konsumentkunskap åk 1–6:</strong> ”Jämförelser av några vanliga varor utifrån jämförpris.” (HKK.1-6.2.3) och ”Skillnaden mellan saklig konsumentinformation och annan påverkan på konsumtionsval. Reklam i olika former, även dolda reklambudskap.” (HKK.1-6.2.2)</p>
+      <p><strong>Källor:</strong> jämförpris och märkning enligt Konsumentverkets och Livsmedelsverkets vägledningar om prisinformation och livsmedelsmärkning; begreppen saklig konsumentinformation och reklam följer Lgr22-kursplanen för hem- och konsumentkunskap.</p>
+      <p><strong>Så funkar det:</strong> tryck på det paket du tror är billigast per liter eller kilo. Rätt kort blir grönt och du får en förklaring som också läses upp. Fel kostar ingenting – du får en ledtråd, och efter två fel pulserar rätt kort. Ingen klocka, inget som tar slut, ingen inloggning och inga länkar ut.</p>
+      <p class="meta">Version 1 · uppdaterad 2026-12-09</p>
+    </details>
+  </div>
+</section>
+
+<section class="slut" id="niva" hidden>
+  <div class="slut-inner">
+    <div class="kotten-ram" id="kottenniva" aria-hidden="true"></div>
+    <h2 id="nivarubrik">Snyggt!</h2>
+    <p class="slutrad" id="nivarad"></p>
+    <button class="spela-knapp" id="fortsattknapp">Fortsätt</button>
+  </div>
+</section>
+
+<section class="slut" id="slut" hidden>
+  <div class="slut-inner">
+    <div class="kotten-ram" id="kottenslut" aria-hidden="true"></div>
+    <h2 id="slutrubrik">Alla nivåer är klara!</h2>
+    <p class="slutstjarnor" id="slutstjarnor">★ 0 av 15</p>
+    <p class="slutrad" id="slutrad"></p>
+    <button class="spela-knapp" id="igenknapp">Spela igen</button>
+  </div>
+</section>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
